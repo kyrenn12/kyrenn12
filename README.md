@@ -1,4 +1,7 @@
-# Olá, eu sou a kyrenn12! 👋
+# 🔮 kyrenn12
+
+![](https://readme-typing-svg.demolab.com?font=Ubuntu&weight=700&size=28&pause=1000&color=FFFFFF&background=7B2CBF&width=435&lines=Bem-vindo+ao+meu+projeto!;Kyrenn12+-+Flask+App)
+
 
 <div align="center">
   <img src="https://i.pinimg.com/736x/f9/db/2b/f9db2b338ca2d8b884515bd37d3630be.jpg" alt="Banner Animado" width="100%">
