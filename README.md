@@ -1,6 +1,6 @@
 # 🔮 kyrenn12
 
-![](https://readme-typing-svg.demolab.com?font=Ubuntu&weight=700&size=28&pause=1000&color=FFFFFF&background=7B2CBF&width=435&lines=Bem-vindo+ao+meu+projeto!;Kyrenn12+-+Flask+App)
+![](https://readme-typing-svg.demolab.com?font=Ubuntu&weight=700&size=28&pause=1000&color=FFFFFF&background=7B2CBF&width=435&lines=Bem-vindo+ao+meu+projeto!;Kyrenn12)
 
 
 <div align="center">
