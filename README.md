@@ -1,7 +1,7 @@
 # Olá, eu sou a kyrenn12! 👋
 
 <div align="center">
-  <img src="URL_DO_SEU_GIF_OU_BANNER_AQUI" alt="Banner Animado" width="100%">
+  <img src="https://i.pinimg.com/originals/17/1c/da/171cda35fafe62d3960bb81241b17e99.gif" alt="Banner Animado" width="100%">
 </div>
 
 ---
