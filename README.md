@@ -1,16 +1,67 @@
-## Hi there 👋
+# Olá, eu sou a kyrenn12! 👋
 
-<!--
-**kyrenn12/kyrenn12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="URL_DO_SEU_GIF_OU_BANNER_AQUI" alt="Banner Animado" width="100%">
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💫 Sobre Mim
+
+- 🎮 Desenvolvendo projetos web e jogos (atualmente focada em um **jogo de luta**!).
+- 💻 Tecnologias que utilizo: **JavaScript, HTML, CSS e Python**.
+- 🤝 Desenvolvendo em parceria (como o projeto *tsuki* feito por mim e ela).
+
+---
+
+### 🌌 Personagens Favoritos (Os Escolhidos ⚔️)
+
+> "duvido todos menos esses..."
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><b>Jujutsu Kaisen</b><br><br>Megumi, Maki, Choso, Kirara</td>
+      <td align="center"><b>Genshin / Star Rail</b><br><br>Scara, Kazuha, Blade, Aventurine, Sunday, Dain</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Naruto</b><br><br>Madara, Minato, Kushina</td>
+      <td align="center"><b>Outros Universos</b><br><br>Makima, Tomoe, Wanda, Kyryll, DH</td>
+    </tr>
+  </table>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="URL_DE_UM_GIF_DE_ANIME_AQUI" alt="Anime GIF" width="45%"/>
+  <img src="URL_DE_OUTRO_GIF_DE_ANIME_AQUI" alt="Game GIF" width="45%"/>
+</div>
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+<div align="center">
+  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/python-3570A3?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+</div>
+
+---
+
+### 📊 Estatísticas do GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kyrenn12&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Status do GitHub" height="180px">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyrenn12&layout=compact&theme=dracula" alt="Linguagens Mais Usadas" height="180px">
+</div>
+
+---
+
+<div align="center">
+  <img src="URL_DO_GIF_DE_RODAPE_AQUI" alt="Footer" width="200px">
+  <br>
+  <sub>Feito com 💜 por kyrenn12</sub>
+</div>
